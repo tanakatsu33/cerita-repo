@@ -4,10 +4,10 @@ import { dirname } from "node:path";
 const OUTPUT_PATH = "/output/entry.txt";
 const MIN_LENGTH = 1;
 const MAX_LENGTH = 1000;
-/** Length of the original story.txt; guards against accidental edits to the scenes. */
+/** Length of the original story text; guards against accidental edits to the scenes. */
 const EXPECTED_LENGTH = 780;
 
-// Scenes are joined with a single space, reproducing story.txt exactly.
+// Scenes are joined with a single space, reproducing the original story text exactly.
 const SCENES: readonly string[] = [
   // Scene 1: the vigil — Nenek Sari keeps the little lighthouse burning for paper boats.
   "Sejak suaminya hilang di laut, Nenek Sari menyalakan mercusuar kecil itu setiap malam — bukan untuk kapal besar, melainkan untuk perahu-perahu kertas yang dilepas anak-anak desa, masing-masing membawa satu surat yang tak pernah terkirim. Empat puluh tahun ia menjaga api itu.",
